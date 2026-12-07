@@ -7,9 +7,11 @@ dist/
 reference/
 
 # Local tool settings: Claude's launch.json has this PC's paths; .vercel holds
-# the local Vercel project link.
+# the local Vercel project link; the Vercel CLI writes a short-lived token
+# to .env.local.
 .claude/
 .vercel/
+.env*
 
 # Logs and editor files
 *.log
